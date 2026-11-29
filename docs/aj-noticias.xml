@@ -7,22 +7,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:19:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:57:31 +0000</lastBuildDate>
     <item>
-      <title>Chuva persistente e temperaturas amenas marcam o sábado no Vale do Itajaí</title>
-      <link>https://ajnoticias.com.br/noticia/60001/chuva-persistente-e-temperaturas-amenas-marcam-o-sabado-no-vale-do-itajai</link>
-      <description>Chuva pode ocorrer a qualquer momento, com céu encoberto e temperaturas entre 17°C e 22°C em Blumenau e região.</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60001/chuva-persistente-e-temperaturas-amenas-marcam-o-sabado-no-vale-do-itajai</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60001/7763855c58972f66b94c42fb218b66b0.webp" length="0" type="image/webp"/>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Domingo será de céu encoberto e chuva fraca em Blumenau e região</title>
+      <link>https://ajnoticias.com.br/noticia/60013/domingo-sera-de-ceu-encoberto-e-chuva-fraca-em-blumenau-e-regiao</link>
+      <description>Circulação marítima mantém o tempo instável no Vale do Itajaí, com temperaturas entre 18°C e 24°C.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60013/domingo-sera-de-ceu-encoberto-e-chuva-fraca-em-blumenau-e-regiao</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60013/4719572242e37e8edc7890ea42b139b7.webp" length="0" type="image/webp"/>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Homem é preso após ameaçar mulher de morte e resistir à abordagem policial em Blumenau</title>
-      <link>https://ajnoticias.com.br/noticia/60011/homem-e-preso-apos-ameacar-mulher-de-morte-e-resistir-a-abordagem-policial-em-blumenau</link>
-      <description>Suspeito foi flagrado ameaçando a vítima no bairro Itoupava Central e precisou ser contido com gás de pimenta e Taser.</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60011/homem-e-preso-apos-ameacar-mulher-de-morte-e-resistir-a-abordagem-policial-em-blumenau</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60011/585a7ca5ad49966ec91332a555d0ab77.webp" length="0" type="image/webp"/>
-      <pubDate>Sun, 28 Nov 2038 00:00:00 +0000</pubDate>
+      <title>Homem é preso por agredir a própria irmã durante discussão em Blumenau</title>
+      <link>https://ajnoticias.com.br/noticia/60017/homem-e-preso-por-agredir-a-propria-irma-durante-discussao-em-blumenau</link>
+      <description>Suspeito estava sob efeito de álcool e foi detido após a Polícia Militar ser acionada para atender uma ocorrência de violência doméstica.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60017/homem-e-preso-por-agredir-a-propria-irma-durante-discussao-em-blumenau</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60017/cb88a9e9baa17c016513b900744e2abb.webp" length="0" type="image/webp"/>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
