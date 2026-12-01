@@ -7,22 +7,30 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:51:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:27:01 +0000</lastBuildDate>
     <item>
-      <title>Segunda-feira tem céu nublado, chuva fraca pela manhã e risco de pancada rápida à tarde em Blumenau</title>
-      <link>https://ajnoticias.com.br/noticia/60024/segunda-feira-tem-ceu-nublado-chuva-fraca-pela-manha-e-risco-de-pancada-rapida-a-tarde-em-blumenau</link>
-      <description>Temperatura varia de 19°C na mínima a 26°C na máxima; vento é fraco de leste/sudeste</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60024/segunda-feira-tem-ceu-nublado-chuva-fraca-pela-manha-e-risco-de-pancada-rapida-a-tarde-em-blumenau</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60024/5a6b76620d22aa1555535793c7e7a66a.webp" length="0" type="image/webp"/>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Blumenau registra três novos casos de dengue e chega a 23 em 2026</title>
+      <link>https://ajnoticias.com.br/noticia/60047/blumenau-registra-tres-novos-casos-de-dengue-e-chega-a-23-em-2026</link>
+      <description>Município não registra mortes pela doença; balanço considera o período de 16 a 30 de novembro.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60047/blumenau-registra-tres-novos-casos-de-dengue-e-chega-a-23-em-2026</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60047/acd9f6ac3972bd8d98248aa72b346b20.webp" length="0" type="image/webp"/>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Duas mulheres são presas após briga por ciúmes e ameaça de incendiar casa no bairro Fortaleza, em Blumenau</title>
-      <link>https://ajnoticias.com.br/noticia/60026/duas-mulheres-sao-presas-apos-briga-por-ciumes-e-ameaca-de-incendiar-casa-no-bairro-fortaleza-em-blumenau</link>
-      <description>Ocorrência atendida pela PM por volta das 22h terminou na delegacia, com procedimentos pela Lei Maria da Penha</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60026/duas-mulheres-sao-presas-apos-briga-por-ciumes-e-ameaca-de-incendiar-casa-no-bairro-fortaleza-em-blumenau</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60026/325b2766bcbea3d64771576e785d2751.webp" length="0" type="image/webp"/>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Homem agride companheira, deixa mulher gravemente ferida e é preso por tentativa de feminicídio em Blumenau</title>
+      <link>https://ajnoticias.com.br/noticia/60050/homem-agride-companheira-deixa-mulher-gravemente-ferida-e-e-preso-por-tentativa-de-feminicidio-em-blumenau</link>
+      <description>Ocorrência foi registrada durante a madrugada no bairro Velha.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60050/homem-agride-companheira-deixa-mulher-gravemente-ferida-e-e-preso-por-tentativa-de-feminicidio-em-blumenau</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60050/be8d1104314631eabbbc770dcd252cbb.webp" length="0" type="image/webp"/>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Policlínica de Blumenau terá atendimento gratuito para suspeitas de câncer de pele; veja como participar</title>
+      <link>https://ajnoticias.com.br/noticia/60054/policlinica-de-blumenau-tera-atendimento-gratuito-para-suspeitas-de-cancer-de-pele-veja-como-participar</link>
+      <description>Neste ano, a iniciativa tem como tema Cuide dos Sinais e busca alertar a população sobre a identificação de possíveis sinais da doença.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60054/policlinica-de-blumenau-tera-atendimento-gratuito-para-suspeitas-de-cancer-de-pele-veja-como-participar</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60054/75e989a62ef510a0844b4a433af1e786.webp" length="0" type="image/webp"/>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
