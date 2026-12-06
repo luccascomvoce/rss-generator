@@ -7,14 +7,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:05:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:48:33 +0000</lastBuildDate>
     <item>
-      <title>Motociclista é atingido por carro e fica ferido no Badenfurt, em Blumenau; motorista fugiu sem prestar socorro</title>
-      <link>https://ajnoticias.com.br/noticia/60206/motociclista-e-atingido-por-carro-e-fica-ferido-no-badenfurt-em-blumenau-motorista-fugiu-sem-prestar-socorro</link>
-      <description>Após os primeiros socorros, o motociclista foi encaminhado ao Hospital Santa Isabel (HSI).</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60206/motociclista-e-atingido-por-carro-e-fica-ferido-no-badenfurt-em-blumenau-motorista-fugiu-sem-prestar-socorro</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60206/51d6ae6b3b69dda0b41ec761b0f192d5.webp" length="0" type="image/webp"/>
+      <title>Veja como fica a previsão do tempo para este domingo em Blumenau</title>
+      <link>https://ajnoticias.com.br/noticia/60219/veja-como-fica-a-previsao-do-tempo-para-este-domingo-em-blumenau</link>
+      <description>A previsão do AlertaBlu indica um dia de variação entre nuvens e sol.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60219/veja-como-fica-a-previsao-do-tempo-para-este-domingo-em-blumenau</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60219/eaf9c3bd9a7dfea1aed9e8ef257115dd.webp" length="0" type="image/webp"/>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>PM prende dois homens após casos de agressão e ameaça contra mulheres em Blumenau</title>
+      <link>https://ajnoticias.com.br/noticia/60220/pm-prende-dois-homens-apos-casos-de-agressao-e-ameaca-contra-mulheres-em-blumenau</link>
+      <description>Os casos foram registrados nos bairros Velha e Ponta Aguda.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60220/pm-prende-dois-homens-apos-casos-de-agressao-e-ameaca-contra-mulheres-em-blumenau</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60220/1133fd9d72724ac6db01cbdf0d31737f.webp" length="0" type="image/webp"/>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
