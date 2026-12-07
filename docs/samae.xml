@@ -7,14 +7,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:48:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:59:45 +0000</lastBuildDate>
     <item>
-      <title>Comunicado: Sistema interno do Samae passa por manutenção</title>
-      <link>https://www.samae.com.br/noticia/2877/comunicado-sistema-interno-do-samae-passa-por-manutencao</link>
-      <description>Comunicado: Sistema interno do Samae passa por manutenção</description>
-      <guid isPermaLink="false">https://www.samae.com.br/noticia/2877/comunicado-sistema-interno-do-samae-passa-por-manutencao</guid>
-      <enclosure url="https://www.samae.com.br/foto.php?id=2133&amp;tam=180&amp;corta=1" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 12 Apr 2026 00:00:00 +0000</pubDate>
+      <title>Samae finaliza a instalação de nova rede no bairro Fortaleza Alta</title>
+      <link>https://www.samae.com.br/noticia/2878/samae-finaliza-a-instalacao-de-nova-rede-no-bairro-fortaleza-alta</link>
+      <description>Samae finaliza a instalação de nova rede no bairro Fortaleza Alta</description>
+      <guid isPermaLink="false">https://www.samae.com.br/noticia/2878/samae-finaliza-a-instalacao-de-nova-rede-no-bairro-fortaleza-alta</guid>
+      <enclosure url="https://www.samae.com.br/foto.php?id=2134&amp;tam=180&amp;corta=1" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Samae conserta vazamento na Rua 2 de Setembro nesta segunda-feira, dia 7</title>
+      <link>https://www.samae.com.br/noticia/2879/samae-conserta-vazamento-na-rua-2-de-setembro-nesta-segunda-feira-dia-7</link>
+      <description>Samae conserta vazamento na Rua 2 de Setembro nesta segunda-feira, dia 7</description>
+      <guid isPermaLink="false">https://www.samae.com.br/noticia/2879/samae-conserta-vazamento-na-rua-2-de-setembro-nesta-segunda-feira-dia-7</guid>
+      <enclosure url="https://www.samae.com.br/foto.php?id=2135&amp;tam=180&amp;corta=1" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 12 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
