@@ -7,38 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:29:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:33:46 +0000</lastBuildDate>
     <item>
-      <title>Calor intenso mantém temperaturas acima dos 40°C neste sábado em Blumenau</title>
-      <link>https://ajnoticias.com.br/noticia/60749/blumenau-pode-registrar-42dc-e-tem-risco-de-chuva-intensa-neste-sabado</link>
-      <description>Aproximação de frente fria favorece pancadas isoladas com trovoadas durante a tarde.</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60749/blumenau-pode-registrar-42dc-e-tem-risco-de-chuva-intensa-neste-sabado</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60749/858eac74defadf8bc75f1892e2d503e1.webp" length="0" type="image/webp"/>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>PM prende quatro suspeitos após tentativa de homicídio no bairro Ponta Aguda, em Blumenau</title>
-      <link>https://ajnoticias.com.br/noticia/60751/pm-prende-quatro-suspeitos-apos-tentativa-de-homicidio-no-bairro-ponta-aguda-em-blumenau</link>
-      <description>Arma, munições, drogas, dinheiro e dez celulares foram apreendidos.</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60751/pm-prende-quatro-suspeitos-apos-tentativa-de-homicidio-no-bairro-ponta-aguda-em-blumenau</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60751/a81ab52af37fab07bd5ce692ee5ef58a.webp" length="0" type="image/webp"/>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Teste do bafômetro aponta 0,70 mg/l e motorista é levado à delegacia após acidente em Blumenau</title>
-      <link>https://ajnoticias.com.br/noticia/60753/teste-do-bafometro-aponta-0-70-mg-l-e-motorista-e-levado-a-delegacia-apos-acidente-em-blumenau</link>
-      <description>Batida de frente entre dois carros foi registrada na rua Johann Ohf, nesta sexta-feira (25).</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60753/teste-do-bafometro-aponta-0-70-mg-l-e-motorista-e-levado-a-delegacia-apos-acidente-em-blumenau</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60753/b70bc5e676815754c8d88837a8408865.webp" length="0" type="image/webp"/>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sistema de abastecimento melhora em Blumenau, mas moradores ainda podem ficar sem água neste sábado, informa Samae</title>
-      <link>https://ajnoticias.com.br/noticia/60755/sistema-de-abastecimento-melhora-em-blumenau-mas-moradores-ainda-podem-ficar-sem-agua-neste-sabado-informa-samae</link>
-      <description>O Samae continua acompanhando o abastecimento em toda a cidade e prevê reforçar o atendimento com caminhões-pipa nas áreas afetadas.</description>
-      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60755/sistema-de-abastecimento-melhora-em-blumenau-mas-moradores-ainda-podem-ficar-sem-agua-neste-sabado-informa-samae</guid>
-      <enclosure url="https://ajnoticias.com.br/images/noticias/60755/18da8350d631eb8c5212356c2222be16.webp" length="0" type="image/webp"/>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Com chegada de frente fria, calor perde intensidade em Blumenau neste domingo</title>
+      <link>https://ajnoticias.com.br/noticia/60763/com-chegada-de-frente-fria-calor-perde-intensidade-em-blumenau-neste-domingo</link>
+      <description>Temperaturas devem variar entre 23°C e 31°C, com aumento da nebulosidade e pancadas isoladas de chuva a partir da tarde.</description>
+      <guid isPermaLink="false">https://ajnoticias.com.br/noticia/60763/com-chegada-de-frente-fria-calor-perde-intensidade-em-blumenau-neste-domingo</guid>
+      <enclosure url="https://ajnoticias.com.br/images/noticias/60763/a80daeb6f237f2ec04dfbea96722f0f0.webp" length="0" type="image/webp"/>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
